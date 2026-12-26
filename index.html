@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RabtaApp</title>
+<style>
+body{font-family:sans-serif;margin:0;background:#ece5dd}
+header{background:#075e54;color:white;padding:16px;font-size:22px;font-weight:bold}
+#chat{padding:15px;height:65vh;overflow-y:auto}
+.msg{background:white;padding:10px 14px;border-radius:10px;margin:8px 0;max-width:80%}
+.me{background:#dcf8c6;margin-left:auto}
+#bar{display:flex;padding:10px;background:#f0f0f0;position:fixed;bottom:0;left:0;right:0}
+#text{flex:1;padding:12px;border-radius:25px;border:1px solid #ccc;font-size:16px}
+button{background:#25d366;color:white;border:none;border-radius:25px;padding:0 20px;margin-left:8px;font-size:16px}
+</style>
+</head>
+<body>
+<header>RabtaApp</header>
+<div id="chat"><div class="msg">Assalam-o-Alaikum! RabtaApp me khush aamdeed.</div></div>
+<div id="bar">
+<input id="text" placeholder="Message likho...">
+<button onclick="send()">Bhejo</button>
+</div>
+<script>
+function send(){
+var t=document.getElementById('text');
+if(t.value.trim()=='')return;
+var d=document.createElement('div');
+d.className='msg me';
+d.innerText=t.value;
+document.getElementById('chat').appendChild(d);
+t.value='';
+}
+</script>
+</body>
+</html>
