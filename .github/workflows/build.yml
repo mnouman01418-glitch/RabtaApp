@@ -13,6 +13,7 @@ jobs:
           mkdir -p source
           unzip -o rabtaapp.zip -d source
           ls source
+          grep -E "applicationId|namespace" source/app/build.gradle.kts
                     find source -name "capacitor.config.*" -exec cat {} \;
           find source -path "*android/app/build.gradle" -exec cat {} \;
       - uses: actions/setup-java@v4
