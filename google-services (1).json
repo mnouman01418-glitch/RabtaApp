@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1038785123152",
+    "project_id": "rabtaapp-e7398",
+    "storage_bucket": "rabtaapp-e7398.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1038785123152:android:81e2341ae4d78b30479255",
+        "android_client_info": {
+          "package_name": "com.aistudio.luminaoptics.uwgkhz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCqNrgIW2U379yBYvHhkZ8vhBzeuoZwWeU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
