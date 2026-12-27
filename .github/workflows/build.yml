@@ -13,6 +13,8 @@ jobs:
           mkdir -p source
           unzip -o rabtaapp.zip -d source
           ls source
+                    find source -name "capacitor.config.*" -exec cat {} \;
+          find source -path "*android/app/build.gradle" -exec cat {} \;
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
