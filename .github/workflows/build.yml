@@ -21,7 +21,7 @@ jobs:
           distribution: temurin
           java-version: '17'
       - name: Create debug keystore
-        run: keytool -genkeypair -v -keystore source/debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US" && keytool -list -v -keystore source/debug.keystore -alias androiddebugkey -storepass android
+        run: if [ -f debug.keystore ]; then cp debug.keystore source/debug.keystore; else  keytool -genkeypair -v -keystore source/debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"; fi && keytool -list -v -keystore source/debug.keystore -alias androiddebugkey -storepass android
       - name: Build APK
         working-directory: source
         run: |
@@ -31,3 +31,7 @@ jobs:
         with:
           name: RabtaApp-APK
           path: source/app/build/outputs/apk/debug/*.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: RabtaApp-Keystore
+          path: source/debug.keystore
