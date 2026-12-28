@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "1038785123152",
+    "project_id": "rabtaapp-e7398",
+    "storage_bucket": "rabtaapp-e7398.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1038785123152:android:81e2341ae4d78b30479255",
+        "android_client_info": {
+          "package_name": "com.aistudio.luminaoptics.uwgkhz"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1038785123152-1945b5lft0p32pcao12508e6psiob11o.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.luminaoptics.uwgkhz",
+            "certificate_hash": "5ded1bbf27fc86943be4b0509729e1c83ea5855e"
+          }
+        },
+        {
+          "client_id": "1038785123152-ckh87npog4ta3iugbo7b9smj1570cca7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.luminaoptics.uwgkhz",
+            "certificate_hash": "d799622e0e2b2878de26ddbd117ec1ede8bd3d0a"
+          }
+        },
+        {
+          "client_id": "1038785123152-m4n9fo10gjbfk8c86h7vua0dl9t7sc22.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCqNrgIW2U379yBYvHhkZ8vhBzeuoZwWeU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1038785123152-m4n9fo10gjbfk8c86h7vua0dl9t7sc22.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
