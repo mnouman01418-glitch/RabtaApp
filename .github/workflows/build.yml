@@ -12,6 +12,9 @@ jobs:
         run: |
           mkdir -p source
           unzip -o rabtaapp.zip -d source
+          cp "google-services (3).json" source/app/google-services.json || true
+          cp "google-services (3).json" source/android/app/google-services.json || true
+          find source -name "google-services.json"
           ls source
           grep -E "applicationId|namespace" source/app/build.gradle.kts
                     find source -name "capacitor.config.*" -exec cat {} \;
