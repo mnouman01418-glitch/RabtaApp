@@ -11,7 +11,7 @@ jobs:
       - name: Unzip app
         run: |
           mkdir -p source
-          unzip -o "rabtaapp (3).zip" -d source
+          unzip -o "rabtaapp.zip" -d source
           cp "google-services (3).json" source/app/google-services.json || true
           cp "google-services (3).json" source/android/app/google-services.json || true
           find source -name "google-services.json"
