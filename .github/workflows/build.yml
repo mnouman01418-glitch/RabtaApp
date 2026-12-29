@@ -19,6 +19,7 @@ jobs:
           grep -E "applicationId|namespace" source/app/build.gradle.kts
                     find source -name "capacitor.config.*" -exec cat {} \;
           find source -path "*android/app/build.gradle" -exec cat {} \;
+          grep -rn --exclude-dir=node_modules -E "disableNetwork|enableNetwork|initializeFirestore|connectFirestoreEmulator|experimentalForceLongPolling" source || true
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
